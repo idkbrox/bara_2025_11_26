@@ -1,0 +1,16 @@
+{
+    "timestamp": "2025-11-26T11:39:00.759847",
+    "project_folder": "C:\\Users\\barah\\OneDrive - Hladikovi.NET\\Itg\\bara_2025_11_26",
+    "project_folder_hash": "f6382ff14ff6fa59fc42c365c16dd0771295f8cca83b0c39ec4328dbe29fb790",
+    "python_executable": "C:\\Users\\barah\\OneDrive - Hladikovi.NET\\Itg\\bara_2025_11_26\\venv\\Scripts\\python.exe",
+    "python_version": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+    "public_ip": "195.39.44.178",
+    "local_ip": "172.16.1.230",
+    "unique_token": "ab3fd980cacae93cacc48dedba4c38e1fee37a0f015ee3d42d6a5f0e28b84470",
+    "system_info": {
+        "os": "Windows",
+        "os_version": "10.0.26100",
+        "machine": "AMD64",
+        "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel"
+    }
+}
